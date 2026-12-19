@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Flash partition layout">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c76a00"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2c7a57"/></marker><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5a6675"/></marker></defs>
+<rect width="1200" height="320" fill="#fff"/>
+<text x="40" y="46" font-size="26" fill="#17202b" font-weight="700" text-anchor="start">4 MB of flash with the Matter partition scheme</text>
+<rect x="40" y="90" width="1120" height="90" rx="0" fill="#eef1f5" stroke="#b9c3cf" stroke-width="2" />
+<rect x="57.5" y="90" width="840.0" height="90" fill="#1f5fbf"/>
+<rect x="897.5" y="90" width="236.2" height="90" fill="#8fa1b5"/>
+<rect x="57.5" y="90" width="775.2" height="90" fill="#174a96"/>
+<text x="440" y="130" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">app0: 3 MB</text>
+<text x="440" y="157" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">firmware uses 2,902,896 bytes (92%)</text>
+<text x="1014" y="130" font-size="18" fill="#17202b" font-weight="700" text-anchor="middle">spiffs</text>
+<text x="1014" y="155" font-size="15" fill="#17202b" font-weight="400" text-anchor="middle">864 KB, unused</text>
+<rect x="49.8" y="90" width="5.5" height="90" fill="#c76a00"/>
+<path d="M52.6 180 V215" stroke="#c76a00" stroke-width="2.5" fill="none"/>
+<text x="40" y="240" font-size="18" fill="#c76a00" font-weight="700" text-anchor="start">nvs: 20 KB at 0x9000</text>
+<text x="40" y="266" font-size="16" fill="#17202b" font-weight="400" text-anchor="start">Wi-Fi credentials and Matter fabrics.</text>
+<text x="40" y="290" font-size="16" fill="#17202b" font-weight="400" text-anchor="start">Survives a normal upload.</text>
+<path d="M1143.8 180 V215" stroke="#5a6675" stroke-width="2.5" fill="none"/>
+<text x="1160" y="240" font-size="18" fill="#5a6675" font-weight="700" text-anchor="end">fctry, esp_secure_cert, coredump</text>
+<text x="1160" y="266" font-size="16" fill="#17202b" font-weight="400" text-anchor="end">24 KB + 8 KB + 64 KB</text>
+<text x="600" y="240" font-size="18" fill="#1f5fbf" font-weight="700" text-anchor="middle">One app slot</text>
+<text x="600" y="266" font-size="16" fill="#17202b" font-weight="400" text-anchor="middle">No second slot for an OTA update.</text>
+</svg>
